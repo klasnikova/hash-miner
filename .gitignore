@@ -1,0 +1,26 @@
+.env
+.env.*
+!.env.example
+
+/target/
+/logs/
+*.log
+
+# wallet/secret exports
+wallets/
+*.key
+*.pem
+*keystore*
+*seed*
+*mnemonic*
+
+# local/binary artifacts that should be reviewed before adding
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+
+.DS_Store
+.vscode/
+.idea/
